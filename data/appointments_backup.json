@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Reunión con elias",
+    "start": "2025-12-28T10:00:00",
+    "end": "2025-12-28T10:30:00",
+    "status": "Programada",
+    "notes": "interesado en ada",
+    "id": "appt_1766957075889"
+  },
+  {
+    "title": "Reunión",
+    "start": "2025-12-29T10:00:00",
+    "end": "2025-12-29T10:30:00",
+    "status": "Programada",
+    "notes": "reunion",
+    "id": "appt_1767043907599"
+  },
+  {
+    "title": "Reunión",
+    "start": "2025-12-18T10:00:00",
+    "end": "2025-12-18T10:30:00",
+    "status": "Completada",
+    "notes": "exposicion ada",
+    "id": "appt_1767044900024"
+  }
+]
